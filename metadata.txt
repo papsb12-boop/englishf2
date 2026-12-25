@@ -1,0 +1,21 @@
+MAKLUMAT METADATA
+
+Tajuk: Listen and Follow
+No. ESP: 1 daripada 40
+Buku teks: Next Steps, Bahasa Inggeris Tingkatan 2
+Kurikulum: Kurikulum Persekolahan 2027 (KP2027)
+Unit: Unit 1: Living Well
+Tema: People and Culture
+Halaman buku teks: 3, 4, 7, 10, 15
+Standard Pembelajaran: 1.1.1, 1.1.2, 1.1.3, 1.2.1, 3.3.1, Literature in Action
+Jenis bahan: Audio
+Tujuan: Teras; pemulihan
+Deskripsi: Pek audio: tiga trek mendengar (Meet Arif, Feeling Stressed?, Arif's Voice Message), bacaan teks Recharge Your Batteries! dan sajak Ask Me Twice, dengan skrip, ulangan baris dan semakan ringkas.
+Bahasa: Bahasa Inggeris, dengan bantuan Bahasa Melayu
+Sasaran: Murid Tingkatan 2
+Kata kunci: living well, routine, wellbeing, Present Simple, Present Continuous, Form 2
+Fail utama: index.html
+Lakaran kenit: thumbnail.jpg (1280 x 720)
+Versi: 1.0, Disember 2026
+Pengisytiharan AI: Suara naratif dijana komputer (Kokoro-82M v1.0, lesen Apache 2.0). Gambar daripada buku teks; watak Arif: Ilustrasi vektor dan animasi dibangunkan dengan bantuan AI (Claude Opus 5.6). Tertakluk pada semakan manusia.
+Penerbit: (diisi selepas lantikan)

@@ -1,0 +1,55 @@
+1
+00:00:01,180 --> 00:00:03,463
+Track 1.1. Meet Arif.
+
+2
+00:00:04,163 --> 00:00:08,409
+Mei Yee: Hi! You must be Arif. I'm Mei Yee. Welcome to SMK Taman Damai!
+
+3
+00:00:08,829 --> 00:00:13,316
+Arif: Hi, Mei Yee. Thanks! Yes, I'm from Kota Kinabalu, in Sabah.
+
+4
+00:00:13,736 --> 00:00:16,065
+Mei Yee: Wow, that's far! Is your family here too?
+
+5
+00:00:16,485 --> 00:00:22,828
+Arif: Not yet. My parents are working in Kota Kinabalu this year, so I'm living with my aunt in Petaling Jaya.
+
+6
+00:00:23,248 --> 00:00:24,899
+Mei Yee: How do you get to school?
+
+7
+00:00:25,319 --> 00:00:30,494
+Arif: I get up at half past five every morning and I take the bus. It's a long ride!
+
+8
+00:00:30,914 --> 00:00:33,307
+Mei Yee: Half past five! Do you eat breakfast?
+
+9
+00:00:33,727 --> 00:00:40,015
+Arif: Always! My aunt makes nasi lemak. But I don't like spicy food, so she makes mine without sambal.
+
+10
+00:00:40,435 --> 00:00:42,732
+Mei Yee: What do you like doing in your free time?
+
+11
+00:00:43,152 --> 00:00:48,725
+Arif: I love swimming, and I draw comics. At the moment, I'm learning to play the ukulele.
+
+12
+00:00:49,145 --> 00:00:54,082
+Mei Yee: Cool! I play badminton every Tuesday after school. You can join the club if you like.
+
+13
+00:00:54,502 --> 00:00:58,948
+Arif: Really? Yes, I'd like that. I'm a bit nervous about my first week.
+
+14
+00:00:59,368 --> 00:01:03,493
+Mei Yee: Don't worry, everyone is friendly here. Come on, I'll show you the canteen!
