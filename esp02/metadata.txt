@@ -1,0 +1,21 @@
+MAKLUMAT METADATA
+
+Tajuk: Words and Reading
+No. ESP: 2 daripada 40
+Buku teks: Next Steps, Bahasa Inggeris Tingkatan 2
+Kurikulum: Kurikulum Persekolahan 2027 (KP2027)
+Unit: Unit 1: Living Well
+Tema: People and Culture
+Halaman buku teks: 2, 4
+Standard Pembelajaran: 3.1.1, 3.2.1, 3.2.2, 3.3.2, 4.1.2
+Jenis bahan: Latihan interaktif HTML5
+Tujuan: Pengukuhan; pengayaan
+Deskripsi: Kad imbas dengan audio, permainan padanan, isi tempat kosong, kuiz kefahaman Recharge Your Batteries!, tiga teks bacaan tambahan dan log bacaan.
+Bahasa: Bahasa Inggeris, dengan bantuan Bahasa Melayu
+Sasaran: Murid Tingkatan 2
+Kata kunci: living well, routine, wellbeing, Present Simple, Present Continuous, Form 2
+Fail utama: index.html
+Lakaran kenit: thumbnail.jpg (1280 x 720)
+Versi: 1.0, Disember 2026
+Pengisytiharan AI: Suara naratif dijana komputer (Kokoro-82M v1.0, lesen Apache 2.0). Ilustrasi vektor dan animasi dibangunkan dengan bantuan AI (Claude Opus 5.6). Tertakluk pada semakan manusia.
+Penerbit: (diisi selepas lantikan)
